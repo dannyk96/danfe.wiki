@@ -4,7 +4,7 @@ Here I will upload much of the discussion - including several pieces of document
 
 Codes
 
-   Code | Role| Purpose
+   Code ! Role! Purpose
 +----+|----------|-------------
 Danfe | FE Analysis | Keyword Driven, can do meshgen too
 Danmesh | FE Mesh generator | Keyword Driven, 2d/3d Structured
