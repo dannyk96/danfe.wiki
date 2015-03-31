@@ -1,0 +1,14 @@
+Welcome to the DANFE wiki!
+--------------------------
+Here I will upload much of the discussion - including several pieces of documentation
+
+Codes
+
+   Code | Role| Purpose
++----+|----------|-------------
+Danfe | FE Analysis | Keyword Driven, can do meshgen too
+Danmesh | FE Mesh generator | Keyword Driven, 2d/3d Structured
+Danfront | FE MEsh Generation | 2d unstructured triangle generator
+Danplot   | FE post-processor  | 2d/3d GUI based, includes own hidden line algorithms
+Danqp     | FE plotter    | provides a quick 2d plot of the mesh to screen
+Danqp_ps   | FE plotter   | 2d FE plotter, generates postscipt using built-in driver
