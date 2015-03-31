@@ -13,4 +13,4 @@ Danplot      | FE post-processor  | 2d/3d GUI based, includes own hidden line al
 Danqp        | FE plotter         | provides a quick 2d plot of the mesh to screen
 Danqp_ps     | FE plotter         | 2d FE plotter, generates postscipt using built-in driver
  
-See a great MD cheaetsheet at https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+MD help is at [Markdown Syntax] http://sourceforge.net/p/colcmd/discussion/markdown_syntax See a great MD cheaetsheet at https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
